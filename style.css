@@ -136,3 +136,23 @@ label{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-tra
 .tbl tbody tr:last-child td{border-bottom:0}
 .linkbtn{background:none;border:0;padding:0;font-weight:600;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;text-align:left}
 .linkbtn:hover{text-decoration-color:var(--brass)}
+
+/* --- Photos et invitations --- */
+.dleft{display:flex;gap:14px;align-items:flex-start;min-width:0}
+.photo{width:96px;height:128px;flex:none;border-radius:6px;border:1px solid var(--line);object-fit:cover;background:var(--surface)}
+.photo.ph{display:grid;place-items:center;text-align:center;padding:6px;font-size:12px;color:var(--muted);background:color-mix(in srgb,var(--brass) 8%,var(--surface))}
+.code{font-size:16px;font-weight:500;letter-spacing:.06em}
+.gate-alt{margin:16px 0 0;text-align:center}
+
+/* --- Annonce, doublons, véhicules, mandats --- */
+.annonce{background:color-mix(in srgb,var(--brass) 20%,var(--surface));border-bottom:1px solid var(--line)}
+.annonce-in{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding-block:10px}
+.annonce-in .grow{min-width:0}
+.annonce-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.count.red{background:var(--bad);color:#fff}
+.dup{border:1px solid var(--warn);border-radius:6px;padding:8px 10px;margin-bottom:12px;display:flex;flex-direction:column;gap:2px;align-items:flex-start;font-size:14px}
+.warnbar{border:1px solid var(--bad);border-left-width:4px;border-radius:6px;padding:8px 12px;margin-bottom:16px;background:color-mix(in srgb,var(--bad) 8%,var(--surface))}
+.plate{display:inline-block;font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;border:2px solid #1b2a4a;border-radius:5px;padding:0 8px;background:#fff;color:#111;font-size:14px}
+.vlinks{line-height:2}
+.pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 0}
+details summary{cursor:pointer;color:var(--brass-ink);font-weight:600;margin:4px 0}
